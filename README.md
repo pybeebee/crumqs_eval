@@ -146,11 +146,12 @@ Evaluation metrics are defined consistently with [prior work](https://arxiv.org/
 
 If you find the content of this project helpful, please cite our paper as follows:
 ```bibtex
-@article{liu2025crumqs,
-    title={Evaluating Retrieval-Augmented Generation Systems on Unanswerable, Uncheatable, Realistic, Multi-hop Queries}, 
-    author={Gabrielle Kaili-May Liu and Bryan Li and Arman Cohan and William Gantt Walden and Eugene Yang},
-    journal={arXiv preprint arXiv:2510.11956},
-    year={2025},
-    url={https://arxiv.org/abs/2510.11956}, 
+@inproceedings{liu2026investigating,
+  title={Investigating Retrieval-Augmented Generation Systems on Unanswerable, Uncheatable, Realistic, Multi-hop Queries},
+  author={Liu, Gabrielle Kaili-May and Li, Bryan and Cohan, Arman and Walden, William Gantt and Yang, Eugene},
+  booktitle={European Conference on Information Retrieval},
+  pages={360--370},
+  year={2026},
+  organization={Springer}
 }
 ```
